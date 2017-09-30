@@ -31,5 +31,3 @@ For now the project works with pure javascript and the analysis is only based on
 
 ## How it could be improved
 At the beginning of the project I planned to use RiTa.js to perform the text analysis, but finally I decided to focus more on the meaning of the words than on a super-accurate grammatical analysis. I made this decision for both practical and conceptual reasons. 
-
-After all, the project is quite stuck because of the slow speed of the script, on long web pages it can take few seconds to scan the whole page. So for now the idea is to find a way to optimize the process in such a way as to permit the script to look for more words.
