@@ -24,10 +24,3 @@ Example : chaos, crisis, migration wave, disastrous effects...
 Example : great, fantastic / immoral, odious, sinful...
 + Lexical field of truth.
 Example : true, wrong, truly...
-
-
-## How does it work now
-For now the project works with pure javascript and the analysis is only based on a research for specific words stored in a list. These words are taken from the categories listed above.
-
-## How it could be improved
-At the beginning of the project I planned to use RiTa.js to perform the text analysis, but finally I decided to focus more on the meaning of the words than on a super-accurate grammatical analysis. I made this decision for both practical and conceptual reasons. 
